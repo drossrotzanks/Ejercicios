@@ -1,0 +1,8 @@
+C:\Users\valen\OneDrive\Escritorio\FA\Ejercicios\Ejercicio_C#\Ejercicio_C#\bin\Debug\Ejercicio_C#.exe.config
+C:\Users\valen\OneDrive\Escritorio\FA\Ejercicios\Ejercicio_C#\Ejercicio_C#\bin\Debug\Ejercicio_C#.exe
+C:\Users\valen\OneDrive\Escritorio\FA\Ejercicios\Ejercicio_C#\Ejercicio_C#\bin\Debug\Ejercicio_C#.pdb
+C:\Users\valen\OneDrive\Escritorio\FA\Ejercicios\Ejercicio_C#\Ejercicio_C#\obj\Debug\Ejercicio_C#.csproj.AssemblyReference.cache
+C:\Users\valen\OneDrive\Escritorio\FA\Ejercicios\Ejercicio_C#\Ejercicio_C#\obj\Debug\Ejercicio_C#.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Escritorio\FA\Ejercicios\Ejercicio_C#\Ejercicio_C#\obj\Debug\Ejercicio_C#.exe
+C:\Users\valen\OneDrive\Escritorio\FA\Ejercicios\Ejercicio_C#\Ejercicio_C#\obj\Debug\Ejercicio_C#.pdb
+C:\Users\valen\OneDrive\Escritorio\FA\Ejercicios\Ejercicio_C#\Ejercicio_C#\obj\Debug\Ejercicio_C#.exe.config
